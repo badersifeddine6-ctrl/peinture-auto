@@ -29,9 +29,7 @@ jobs:
           gradle-version: "8.9"
 
       - name: Accepter les licences Android
-        run: |
-          set -o pipefail
-          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses
 
       - name: Installer les composants Android
         run: |
